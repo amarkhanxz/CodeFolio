@@ -1,8 +1,8 @@
-# Amar Akram – Developer Portfolio
+# CodeFolio
 
-Personal portfolio website of **Amar Akram**, a Software Development student at Dublin Business School with experience in full-stack development, AI-driven solutions and cloud technologies.
+A dark, code-themed developer portfolio by **Amar Akram**, a Software Development student at Dublin Business School with experience in full-stack development, AI-driven solutions and cloud technologies.
 
-🔗 **Live site:** https://amarkhanxz.github.io/my-portfolio/
+🔗 **Live site:** https://amarkhanxz.github.io/CodeFolio/
 
 ## About
 
@@ -15,7 +15,7 @@ A single-page, responsive portfolio built with plain HTML, CSS and JavaScript, n
 - **Experience**: roles at Genix Stack (Full Stack Developer) and SM Sami Inc. (Frontend Developer & UI/UX Designer)
 - **Skills**: languages, frameworks, cloud & DevOps, UI/UX and testing tools
 - **Projects**: featured client work with links to live sites
-- **Education**: BSc in Software Development (Dublin Business School) and earlier studies
+- **Education**: Bachelor's in Software Development (Dublin Business School) and earlier studies
 - **Contact**: ways to reach me
 
 ## Built with
@@ -28,7 +28,7 @@ A single-page, responsive portfolio built with plain HTML, CSS and JavaScript, n
 ## Project structure
 
 ```
-my-portfolio/
+CodeFolio/
 ├── index.html   # page content and layout
 ├── style.css    # styling and responsive design
 ├── script.js    # animations and interactivity
@@ -38,8 +38,8 @@ my-portfolio/
 ## Run locally
 
 ```bash
-git clone https://github.com/amarkhanxz/my-portfolio.git
-cd my-portfolio
+git clone https://github.com/amarkhanxz/CodeFolio.git
+cd CodeFolio
 ```
 
 Then open `index.html` in your browser. No installation is needed.
